@@ -1,0 +1,171 @@
+/* css reset  */
+* {
+  margin: 0;
+  padding: 0;
+}
+/* navbar desing  */
+#navbar {
+  display: flex;
+  align-items: center;
+  position: relative; /* automatic take the bgc height and width according to navbar of logo*/
+  font-family: "Courier New", Courier, monospace;
+}
+/* ninga technique emmit technique  */
+#navbar::before {
+  content: "";
+  background-color: #000;
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  /* padding-top: 0; */
+  top: 0px;
+  left: 0px;
+  z-index: -1; /* content show bg color ke upper*/
+  opacity: 0.5;
+}
+/* logo style and image */
+#logo {
+  margin: 10px 35;
+}
+#logo img {
+  height: 53px;
+  cursor: pointer;
+  margin: 6px 22px;
+  border-radius: 30px;
+  border: 7px dotted rgb(29, 222, 67);
+}
+#logo img:hover {
+  color: none;
+  background-color: rgb(203, 230, 70);
+}
+/* navigatio list style  */
+#navbar ul {
+  display: flex;
+}
+
+#navbar ul li {
+  list-style: none;
+  font-size: 1.3rem;
+}
+#navbar ul li a {
+  color: white;
+  display: block;
+  padding: 3px 22px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-family: "Courier New", Courier, monospace;
+  text-transform: capitalize;
+  font-weight: bolder;
+}
+
+#navbar ul li a:hover {
+  color: #000;
+  background-color: white;
+}
+
+/* home section desing */
+#home {
+  display: flex;
+  flex-direction: column; /*to come back colom of text row form*/
+  padding: 3px 200px; /* first top & botom denoted and second left and right*/
+  height: 630px; /*that is used to between section of text to set between */
+  justify-content: center;
+  align-items: center; /* each text of division of text move to center converted placed position */
+}
+#home::before {
+  content: ""; /* firstly written this line*/
+  background: url(../h.jpg) no-repeat center center/cover;
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0px;
+  left: 0px;
+  z-index: -1;
+  opacity: 0.89;
+}
+#home h1 {
+  color: white;
+}
+/* SERVICES SECTOION  */
+#services {
+  display: flex;
+  margin: 0px;
+}
+#services .box {
+  border: 2px dotted #d0139a;
+  padding: 12px;
+  margin: 5px;
+  border-radius: 23px;
+  background-color: white;
+}
+#services .box img {
+  height: 160px;
+  display: block;
+  margin: auto;
+}
+#services .box p {
+  font-size: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* client section  */
+#client-section {
+  height: 340px;
+}
+#client-section::before {
+  content: "";
+  position: absolute;
+  height: 50%;
+  width: 100%;
+  background: url(../img7.png) no-repeat center center/cover;
+  z-index: -1;
+  opacity: 0.4;
+}
+#client {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#client img {
+  height: 120px;
+}
+.client-item {
+  padding: 30px;
+}
+
+/* Utility class  */
+.h-primary {
+  font-size: 2.8rem;
+  padding: 12px;
+  text-transform: capitalize;
+  font-family: "Times New Roman", Times, serif;
+}
+.h-secondary {
+  font-size: 2.2rem;
+  padding: 12px;
+  text-transform: capitalize;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#home p {
+  font-size: 30px;
+  color: white;
+  text-align: center;
+  font-family: "Times New Roman", Times, serif;
+}
+.btn {
+  border-radius: 24px;
+  padding: 9px;
+  border: 7px dotted green; /* that os know you*/
+  background-color: rgb(19, 18, 18);
+  color: rgb(230, 144, 144);
+  font-size: 18px;
+  margin-top: 10px;
+  cursor: pointer; /* that work the make hand shape finger tell click cursure is change */
+}
+.btn:hover {
+  background-color: rgb(234, 219, 219); /* that os know you*/
+}
+.center {
+  text-align: center;
+}

@@ -1,0 +1,365 @@
+/* css reset  */
+*{
+    margin: 0;
+    padding: 0;
+}
+/* navbar desing  */
+#navbar{
+    display:flex;
+    flex-wrap: wrap;
+   align-items: center;
+   position: relative; /* automatic take the bgc height and width according to navbar of logo*/
+   font-family: 'Courier New', Courier, monospace;
+}
+/* ninga technique emmit technique  */
+#navbar::before{
+    content: " ";
+    background-color:#cce090;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    /* padding-top: 0; */
+    top: 0rem;
+    left: 0rem;
+    z-index: -1; /* content show bg color ke upper*/
+    opacity: 1;
+
+}
+/* logo style and image */
+#logo{
+    margin: .1rem;
+}
+#logo img{
+    height: 5.3rem;
+    cursor: pointer;
+    margin: .6rem 2.2rem;
+    border-radius: 3rem;
+    border: 1rem dotted rgb(29, 222, 67);
+    
+
+}
+#logo img:hover{
+   
+ color: none;
+ background-color: rgb(203, 230, 70);
+    
+}
+/* navigatio list style  */
+#navbar ul{
+    display: flex;
+    
+
+}
+
+
+#navbar ul li{
+    list-style: none;
+    font-size: 2.8rem;
+}
+#navbar ul li a{
+    color: rgb(231, 231, 231);
+ 
+    display: block;
+    padding: .3rem 2.3rem;  
+    border-radius: 2rem;
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace;
+    text-transform: capitalize;
+    font-weight:bolder;
+
+}
+
+#navbar ul li a:hover{
+    color:#000;
+    background-color: rgb(187, 6, 6) ;
+}
+
+
+html{
+    font-size: 62.5%;
+}
+
+/* home section desing */
+#home{
+    display: flex;
+    flex-direction: column; /*to come back colom of text row form*/
+    padding: .3rem 20rem; /* first top & botom denoted and second left and right*/
+    height: 63.0rem;/*that is used to between section of text to set between */
+    justify-content: center;
+    align-items: center;/* each text of division of text move to center converted placed position */
+
+}
+
+#home::before{
+    content: " ";/* firstly written this line*/
+    background:url(../h.jpg) no-repeat center center/cover;
+    position: absolute;
+    background-size: cover;
+    height: 73rem;
+    width: 100%;
+    top: 0rem;
+    left: 0rem;
+    z-index: -1;
+    opacity: 0.9;
+
+}
+
+
+html{
+    font-size: 62.5%;
+  
+}
+
+
+
+#home h1{
+    font-size: 4rem;
+    color: white;
+    background-color:#43453d;
+}
+#home p{
+    font-size: 2.4rem;
+    color:white;
+   
+    background-color:#43453d;
+    opacity: 0.9;
+}
+#home button{
+    margin-top: 0.8rem;
+    font-size: 2rem;
+   
+    padding: 0.6rem;
+    border-radius: 2rem;
+    background-color:white;
+    color(srgb red green blue);
+cursor: pointer;
+}
+#home button:hover{
+    background-color: green;
+    color: black;
+}
+
+
+
+
+/* SERVICES SECTOION  */
+#services{
+    display: flex;
+    margin: 0rem;
+    background-color: #120e0e;
+    
+}
+#services .box{
+    border: .2rem dotted #d0139a;
+    padding: 1.2rem;
+    margin: .5rem;
+    border-radius: 2.3rem;
+    background-color: rgb(217, 139, 139);
+    
+}
+#services .box img{
+    height: 16rem;
+    display: block;
+    margin: auto;
+}
+#services .box p{
+    font-size: 1.5rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* client section  */
+#client-section{
+    height:23rem;
+    position: relative;
+    
+}
+#client-section::before{
+    content: " ";
+    position: absolute;
+    height:25rem;
+    width: 100%;
+   background-color:#cce090;
+    z-index: -1;
+    opacity: 0.4;
+    
+}
+#client{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#client img{
+    height: 12rem;
+    
+
+}
+.client-item{
+    padding: 3rem;
+}
+
+
+
+
+/* contact section  */
+#contact{
+ position: relative;
+    padding-top: 1rem;
+}
+.h-primary{
+    text-align: center;
+    justify-content: center;
+  
+}
+#contact::before{
+    content: "";
+   position: absolute;
+   background-color:#cce090;
+    width: 100vw;
+    height: 100vh;
+    background-color: #383a32;
+    z-index: -1;
+    opacity: 0.4;
+    
+}
+#contact-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+#contact-box textarea{
+    width: 23rem;
+    padding: 0.5rem;
+    margin-top: .7rem;
+    border-radius: .5rem;
+    font-size: 1.2rem;
+}
+#contact-box input{
+    width: 23rem;
+    font-size: 1.6rem;
+    padding: 0.5rem;
+    border-radius: .7rem;
+    border: .2rem solid rgb(15, 16, 15);
+}
+#contact-box label{
+    font-size: 2rem;
+    color: #000;
+   
+    text-transform: capitalize;
+}
+#contact-box form{
+    width: 6rem;
+
+    
+}
+#contact-box form input{
+    font-size: 2rem;
+    color: rgb(0, 0, 0);
+    font-weight: bolder;
+}
+#contact-box form textarea{
+    font-size: 2rem;
+    color: rgb(0, 0, 0);
+    font-weight: bolder;
+}
+#btnlogin{
+    padding:.1rem ;
+    width: 8rem;
+    border-radius: 1.5rem;
+    color: black;
+    margin-top: 1rem;
+}
+#btnlogin:hover{
+    background-color: gray;
+    color: greenyellow;
+
+}
+
+/* footer design  */
+footer{
+    height: 20rem;
+    border-radius: 2rem;
+    background-color: #000;
+    color: white;
+}
+
+ /* Utility class  */
+.h-primary, .center{
+    margin-top: 1rem;
+    font-size: 2.8rem;
+    justify-content: center;
+    text-align: center;
+    text-transform: capitalize;
+    font-family:  'Times New Roman', Times, serif;
+   
+  }
+  .h-secondary{
+    font-size: 2.9rem;
+    padding: 1rem;
+    text-transform: capitalize;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+  }
+
+/* this is time section desing start this line of code */
+  .containertime{
+    width: 11rem;
+    height: 11rem;
+    background-image: url(/download\ \(29\).jpeg);
+    background-size: cover;
+    border-radius: 5.5rem;
+    margin-left: 103rem;
+    position: fixed;
+   
+    
+    border: 1rem dotted orange;
+    
+}
+.time{
+    margin-top: 2.2rem;
+    text-align:center;
+    justify-content: center;
+    padding: 1rem;
+    font-size: 1.6rem;
+    font-weight: bolder;
+    color: whitesmoke;
+   
+}
+.time #showclock{
+    font-size: 1.6rem;
+}
+
+
+@media(max-width:998px){
+    html{
+        font-size:52%;
+      
+        
+    }
+}
+@media(max-width:768px){
+    html{
+        font-size: 42%;
+        flex-direction: column;
+    }
+      #client{
+        flex-wrap: wrap;
+      }
+   
+    }
+
+@media(max-width:585px){
+    html{
+        font-size: 35%;
+    }
+        
+     #services{
+        flex-wrap: wrap;
+     }   
+     #contact{
+        margin-top: 20rem;
+        
+     }
+    }
+
+
